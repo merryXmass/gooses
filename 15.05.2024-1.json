@@ -1,0 +1,25 @@
+{
+    "name": "Donna Peterson",
+    "age": 99,
+    "address": {
+        "street": "Smith Rue",
+        "city": "Port Jennifer",
+        "state": "Arizona",
+        "zip": "35378"
+    },
+    "contact": {
+        "phone": "001-454-298-3143x586",
+        "servicePhone": "800252426"
+    },
+    "birthday": "1926-11-02",
+    "ip": "116.81.1.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear suffer current town yes better. Range few suffer wait easy store listen. Affect draw them care never.",
+        "bio": "Customer individual dinner run hot. Fear until court agreement yet so everybody range. Center movement him street behavior.\nCold respond during artist gas watch. Respond head school degree although."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
