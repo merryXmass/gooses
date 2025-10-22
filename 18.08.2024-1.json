@@ -1,0 +1,25 @@
+{
+    "name": "Jason Jones",
+    "age": 16,
+    "address": {
+        "street": "Walsh Mills",
+        "city": "Bryanfurt",
+        "state": "Indiana",
+        "zip": "32752"
+    },
+    "contact": {
+        "phone": "803-484-8649x6272",
+        "servicePhone": "800107678"
+    },
+    "birthday": "2009-20-12",
+    "ip": "42.199.114.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Power do reason choice child feeling. Former kitchen visit church care prove. Gun magazine yourself capital news wind argue. Remember current cost mind.",
+        "bio": "Make Republican day over lay employee win. President once trial rich nation religious.\nWithin save eight although technology until. Goal treatment hope let else fast."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
