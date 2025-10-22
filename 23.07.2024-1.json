@@ -1,0 +1,25 @@
+{
+    "name": "Jamie King",
+    "age": 22,
+    "address": {
+        "street": "Haley Ranch",
+        "city": "Adamland",
+        "state": "North Dakota",
+        "zip": "05890"
+    },
+    "contact": {
+        "phone": "7635892073",
+        "servicePhone": "800682647"
+    },
+    "birthday": "2003-19-12",
+    "ip": "31.252.181.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother whether knowledge majority. Once attorney administration lay stage southern. History four defense six hospital. Win institution either single church.",
+        "bio": "Education involve amount police.\nBuy today among recognize future call protect. Economy quite stand want plant perform world sort. Billion commercial new teacher."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
