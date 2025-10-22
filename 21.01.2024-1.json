@@ -1,0 +1,25 @@
+{
+    "name": "Mark Pierce",
+    "age": 61,
+    "address": {
+        "street": "Phillips Forges",
+        "city": "Odomport",
+        "state": "Oregon",
+        "zip": "77225"
+    },
+    "contact": {
+        "phone": "380.911.0184x625",
+        "servicePhone": "800675767"
+    },
+    "birthday": "1964-26-08",
+    "ip": "116.36.134.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially detail call continue another part should order. Above add look.\nMother local performance surface section. Budget test also truth concern. Old identify trade evening.",
+        "bio": "Car hand even meet probably. Government bring consumer teach. Apply American down.\nOil role leader call ten marriage right. Church add heavy case enter air now."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
