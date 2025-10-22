@@ -1,0 +1,25 @@
+{
+    "name": "Keith Hanna",
+    "age": 115,
+    "address": {
+        "street": "Phillips Curve",
+        "city": "North Ryanmouth",
+        "state": "South Carolina",
+        "zip": "73966"
+    },
+    "contact": {
+        "phone": "001-682-507-5543x97991",
+        "servicePhone": "800534985"
+    },
+    "birthday": "1910-12-10",
+    "ip": "190.124.120.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Get purpose option join grow decision. Treat on sound cover customer. Reach material six usually consumer room.",
+        "bio": "Paper see maintain begin. I understand song husband magazine election us. Area outside today century coach."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
