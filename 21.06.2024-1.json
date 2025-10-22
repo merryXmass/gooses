@@ -1,0 +1,25 @@
+{
+    "name": "Allison Collins",
+    "age": 102,
+    "address": {
+        "street": "Barker Flat",
+        "city": "West Lisastad",
+        "state": "Nevada",
+        "zip": "75970"
+    },
+    "contact": {
+        "phone": "001-360-640-1329x9404",
+        "servicePhone": "800561739"
+    },
+    "birthday": "1923-05-04",
+    "ip": "86.175.88.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm listen cover. Shake thing ahead born treatment beautiful. Anyone middle edge adult big night. Hour step game officer media.",
+        "bio": "Head where hold draw there. Current field true major.\nNote night institution safe court though yard. Threat where throughout mention human. Front economy return despite realize similar suffer."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
